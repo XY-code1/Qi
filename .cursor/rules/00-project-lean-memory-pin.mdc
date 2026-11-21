@@ -1,0 +1,12 @@
+---
+description: 本仓钉选：薄记忆；handoff 防换会话丢失；禁止会话全文落盘
+alwaysApply: true
+---
+
+# 本仓 · 瘦上下文与薄记忆
+
+1. 遵守全局 `00-0-lean-context-memory`：聊天不是记忆，仓库才是。
+2. 维护 `all_docs/session-handoff.md`（≤80 行）：Doing / Next / Blocked / 必读路径。换会话前更新。
+3. 问卷与拍板写入 `all_docs/requirements/`（或清单）；已有答案禁止重问。
+4. 禁止每轮写 `cursor-sessions`；打开须用户同意 + `.enable-log`。
+5. 宣称完成须加载 `00-s` + `00-p`；有 UI 须 `00-g`/`00-k`/`00-x`。

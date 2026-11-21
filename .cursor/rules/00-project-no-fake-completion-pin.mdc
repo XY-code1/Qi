@@ -1,0 +1,14 @@
+---
+description: 本仓钉选：完成≠verify:all；须 CAP 对账 + verify:cap-reconcile（00-s）
+alwaysApply: true
+---
+
+# 本仓 · 禁假完成钉选（00-s）
+
+1. Sprint/Wave/阶段「完成」= **冻结集**内 CAP 全 PASS（或用户书面 DEFER）+ CASE 不粗于 CAP + verify 绿
+2. verify:all 绿 ≠ 专题验收通过
+3. 禁止自裁：不得偷改 `all_docs/qa/本期必有CAP冻结.md`
+4. 对账表：`all_docs/qa/CAP-CASE对账表.md`（须 ⊇ 冻结集）
+5. 有验证脚本后：`npm run verify:cap`（入 verify:all）；宣称 GO 前 `npm run verify:cap:go`
+6. 全局：`00-s-no-fake-completion-gate` + `00-p-topic-cap-case-gate`
+7. 本项目数字人专项：禁止循环假视频、禁止打字机冒充 ASR、禁止 HTTP 轮询冒充信令/RTC 流、禁止砍掉源项目已有 provider/音色/形象选项

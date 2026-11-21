@@ -1,0 +1,10 @@
+---
+description: 本仓钉选：变更必记 all_docs/changes；清单见 tooling
+alwaysApply: true
+---
+
+# 本仓文档同步钉选
+
+1. 变更/bug/功能落地 → 同回合写 `all_docs/changes/`（未写不算完成）
+2. 必读清单：`all_docs/tooling/项目技能规则清单.md`
+3. 全局详规：用户级 `00-a-sdlc-doc-sync` + 技能 `sdlc-doc-sync`

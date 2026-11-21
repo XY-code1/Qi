@@ -1,0 +1,12 @@
+---
+description: 本仓钉选：含 UI 的 Task 必须 mock 对齐 + 行为/视觉同交，禁止擅自降配
+alwaysApply: true
+---
+
+# 本仓 · 视觉双门槛钉选
+
+1. 含 UI 的实现 Task：开工前必须 Read 已批 mock，再 Write UI
+2. 同一 Task 内功能行为与视觉同交；禁止「先骨架后视觉返工」
+3. 对账表必须分列 **行为 | 视觉**；视觉列不得用测试绿顶替
+4. 实现期技能：`visual-dual-gate-implement`；落盘技能：`visual-dual-gate-bootstrap`
+5. 宣称 UI Task 完成前：行为证据 + 视觉截图证据 + verify 绿
