@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <title>上课 · 讲解</title>
+  <link rel="stylesheet" href="edu.css" />
+</head>
+<body>
+  <div class="shell" style="grid-template-columns: var(--rail-w) 1fr 0">
+    <header class="hud">
+      <div class="brand">
+        <div class="brand-mark"></div>
+        <div>启明老师<div class="brand-sub">八年级 · 数学 · 一次函数</div></div>
+      </div>
+      <div class="hud-right">
+        <div class="phase">PHASE · 讲解</div>
+        <div class="status" data-k="ready"><span class="dot"></span>LIVE</div>
+        <div class="timer">06:18</div>
+      </div>
+    </header>
+    <nav class="rail">
+      <a class="active" href="class.html">课堂</a>
+      <a href="student-home.html">首页</a>
+    </nav>
+    <section class="stage stage-split">
+      <div class="particles"><span></span><span></span><span></span><span></span></div>
+      <div class="frame frame-portrait">
+        <div class="face" style="display:flex;align-items:flex-end;justify-content:center;color:var(--text-dim);font-size:12px;letter-spacing:.12em">
+          教师模板 · 真 Live 非循环片
+        </div>
+      </div>
+      <div class="thread-pane thread-side">
+        <div class="thread-log">
+          <div class="bubble-sys">链路就绪 · 双方转写</div>
+          <div class="bubble-row">
+            <div class="chat-ava">师</div>
+            <div>
+              <div class="bubble">一次函数可以写成 y = kx + b。k 决定倾斜程度。</div>
+              <div class="bubble-time">19:02</div>
+            </div>
+          </div>
+          <div class="bubble-row me">
+            <div class="chat-ava me">生</div>
+            <div>
+              <div class="bubble">k 是负数会怎样？</div>
+              <div class="bubble-time">19:03</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="deck">
+        <div class="wave"><i></i><i></i><i></i><i></i><i></i></div>
+        <button class="icon-btn">MIC</button>
+        <button class="icon-btn">CAM</button>
+        <button class="icon-btn">INT</button>
+        <input placeholder="插话，老师会念出来" />
+        <button class="icon-btn hang">下课</button>
+      </div>
+    </section>
+  </div>
+</body>
+</html>

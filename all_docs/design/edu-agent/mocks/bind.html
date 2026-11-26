@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <title>绑定孩子</title>
+  <link rel="stylesheet" href="edu.css" />
+</head>
+<body class="ed">
+  <div class="ed-shell">
+    <header class="hud">
+      <div class="brand"><div class="brand-mark"></div><div>启明老师<div class="brand-sub">BIND 1:1</div></div></div>
+      <a class="linkish" href="parent-home.html">进入家长台 →</a>
+    </header>
+    <div class="ed-main" style="max-width:640px">
+      <h1 class="page">绑定孩子</h1>
+      <p class="sub">本期一个家长只能绑定一个学生。</p>
+      <div class="subj">
+        <h3>创建孩子账号</h3>
+        <div class="field"><label>学生登录名</label><input value="xiaoming" /></div>
+        <div class="field"><label>初始密码</label><input value="请当面告诉孩子" /></div>
+        <div class="field"><label>年级</label>
+          <select><option>七年级</option><option>八年级</option><option>九年级</option></select>
+        </div>
+        <button class="btn primary">创建并绑定</button>
+      </div>
+      <div class="subj" style="margin-top:16px">
+        <h3>或用邀请码绑定</h3>
+        <div class="field"><label>邀请码</label><input placeholder="8 位码" /></div>
+        <button class="btn">绑定已有学生</button>
+      </div>
+      <div class="banner warn">再加一个孩子：本期仅支持一个孩子（按钮禁用）。</div>
+      <button class="btn" disabled>再加一个孩子</button>
+    </div>
+  </div>
+</body>
+</html>

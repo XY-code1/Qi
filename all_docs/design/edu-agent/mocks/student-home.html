@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <title>学生首页</title>
+  <link rel="stylesheet" href="edu.css" />
+</head>
+<body class="ed">
+  <div class="ed-shell">
+    <header class="hud">
+      <div class="brand"><div class="brand-mark"></div><div>启明老师<div class="brand-sub">STUDENT · 小明</div></div></div>
+      <div class="hud-right">
+        <span class="badge">人教版</span>
+        <a class="linkish" href="login.html">退出</a>
+      </div>
+    </header>
+    <div class="ed-main">
+      <h1 class="page">今天上什么课</h1>
+      <p class="sub">选年级和有内容的科目。没有密钥配置、知识库 URI、Agent 列表。</p>
+      <div class="toolbar">
+        <div style="min-width:200px">
+          <label class="hint">年级</label>
+          <input value="八年级 ▾" readonly />
+          <div class="select-menu">
+            <div>七年级</div>
+            <div class="on">八年级</div>
+            <div>九年级</div>
+          </div>
+        </div>
+      </div>
+      <div class="cards">
+        <div class="subj">
+          <span class="meta">预置包就绪</span>
+          <h3>语文</h3>
+          <p>说明文阅读 · 知识点「中心句」</p>
+          <a class="btn primary" href="class.html" style="text-align:center;display:block;text-decoration:none">开始上课</a>
+        </div>
+        <div class="subj">
+          <span class="meta">预置包就绪</span>
+          <h3>数学</h3>
+          <p>一次函数 · 3 道练习题</p>
+          <a class="btn primary" href="class.html" style="text-align:center;display:block;text-decoration:none">开始上课</a>
+        </div>
+        <div class="subj">
+          <span class="meta">预置包就绪</span>
+          <h3>英语</h3>
+          <p>一般过去时</p>
+          <a class="btn primary" href="class.html" style="text-align:center;display:block;text-decoration:none">开始上课</a>
+        </div>
+        <div class="subj disabled">
+          <span class="meta">内容尚未就绪</span>
+          <h3>物理</h3>
+          <p>全科可配置，本期无完整包。不可进入假课堂。</p>
+          <button class="btn" disabled>无法开课</button>
+        </div>
+        <div class="subj later">
+          <span class="tag">后期</span>
+          <h3>错题本</h3>
+          <p>P1 导航可见，本期灰态。</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

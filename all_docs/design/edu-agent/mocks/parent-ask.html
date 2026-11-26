@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <title>家长问老师</title>
+  <link rel="stylesheet" href="edu.css" />
+</head>
+<body>
+  <div class="shell" style="grid-template-columns: var(--rail-w) 1fr 0">
+    <header class="hud">
+      <div class="brand"><div class="brand-mark"></div><div>启明老师<div class="brand-sub">家长咨询 · 独立 Live</div></div></div>
+      <div class="hud-right">
+        <div class="status" data-k="ready"><span class="dot"></span>CONSULT</div>
+        <a class="linkish" href="parent-home.html">挂断返回</a>
+      </div>
+    </header>
+    <nav class="rail">
+      <a href="parent-home.html">报告</a>
+      <a class="active" href="parent-ask.html">问老师</a>
+    </nav>
+    <section class="stage stage-split">
+      <div class="frame frame-portrait"><div class="face" style="display:flex;align-items:flex-end;justify-content:center;color:var(--text-dim);font-size:12px">家校教师</div></div>
+      <div class="thread-pane thread-side">
+        <div class="thread-log">
+          <div class="bubble-row me"><div class="chat-ava me">家</div><div><div class="bubble">今天学了什么？</div></div></div>
+          <div class="bubble-row"><div class="chat-ava">师</div><div><div class="bubble">根据最新报告：数学一次函数，练习 2/3，薄弱点是斜率正负。没有编造学校排名。</div></div></div>
+        </div>
+      </div>
+      <div class="deck">
+        <button class="icon-btn hang">挂断</button>
+      </div>
+    </section>
+  </div>
+</body>
+</html>
