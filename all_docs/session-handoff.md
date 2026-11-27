@@ -1,7 +1,7 @@
 # Session handoff
 
-- **Doing：** Wave3 **技术+视觉已批准**。下一阶段计划（未开工）。
-- **Next：** 用户「进入计划」→ 问卷 Pl + Task 覆盖教室/接话/板书/证据闸。
-- **Blocked：** S-ROOM-01 未 GO 不得宣称教室完成；未确认计划不写实现。
-- **已拍板：** Wave3 需求；Wave3 设计。
-- **必读：** `2026-11-27-Wave3远程讲台-设计.md`；mocks `class-w3.html`
+- **Doing：** Wave3 已确认计划 · E1 从 T0 开工。
+- **Next：** T0 migration 008 → T1 EvidenceGate → 按 plan 连做；失败停。
+- **Blocked：** S-ROOM-01 未 GO 不得宣称教室完成。
+- **已拍板：** 需求+设计+计划（E1）。
+- **必读：** `all_docs/plans/2026-11-27-Wave3远程讲台-plan.md`
