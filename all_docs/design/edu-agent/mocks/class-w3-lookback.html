@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>远程教室 · 回头看学生</title>
+  <link rel="stylesheet" href="edu.css" />
+</head>
+<body>
+  <div class="shell room-shell">
+    <header class="hud">
+      <div class="brand">
+        <div class="brand-mark"></div>
+        <div>启明老师<div class="brand-sub">七年级 · 数学 · 有理数加法</div></div>
+      </div>
+      <div class="hud-right">
+        <div class="status" data-k="ready"><span class="dot"></span>教室就绪</div>
+        <div class="timer">06:41</div>
+      </div>
+    </header>
+    <nav class="rail">
+      <a class="active" href="class-w3.html">教室</a>
+      <a href="student-home-w2.html">首页</a>
+    </nav>
+    <section class="room-stage">
+      <div class="chips-bar">
+        <span class="chip-ph">摸底</span>
+        <span class="chip-ph on">讲解</span>
+        <span class="chip-ph">练习</span>
+        <span class="chip-ph">再讲</span>
+      </div>
+      <div class="room">
+        <div class="wall">
+          <div class="chalkboard">
+            <h2>板上步骤 · 仍停在 ②</h2>
+            <p class="bstep done">① 同号两数相加，取相同符号</p>
+            <p class="bstep on">② 并把绝对值相加　(+3)+(+5)=+(3+5)</p>
+            <p class="bstep">③ 异号则用较大绝对值减去较小绝对值</p>
+          </div>
+        </div>
+        <div class="floor"></div>
+        <div class="teacher look" aria-label="老师回头看学生">
+          <div class="t-head"></div>
+          <div class="t-arm l"></div>
+          <div class="t-torso"></div>
+          <div class="t-arm r"></div>
+          <div class="t-legs"></div>
+        </div>
+        <div class="podium"></div>
+      </div>
+      <div class="cc-dock">师 · 看我这边。这一行写完了，你能不能用自己的话说一遍？</div>
+      <div class="pip">本地预览 · 可关</div>
+      <div class="deck">
+        <div class="wave"><i></i><i></i><i></i><i></i><i></i></div>
+        <button class="icon-btn" type="button">MIC</button>
+        <button class="icon-btn" type="button">CAM</button>
+        <button class="icon-btn" type="button">INT</button>
+        <input placeholder="插话，老师停下来听" />
+        <button class="icon-btn hang" type="button">下课</button>
+      </div>
+    </section>
+  </div>
+</body>
+</html>

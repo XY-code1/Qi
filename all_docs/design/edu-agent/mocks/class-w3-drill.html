@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>远程教室 · 课中练习</title>
+  <link rel="stylesheet" href="edu.css" />
+</head>
+<body>
+  <div class="shell room-shell">
+    <header class="hud">
+      <div class="brand">
+        <div class="brand-mark"></div>
+        <div>启明老师<div class="brand-sub">七年级 · 数学 · 有理数加法</div></div>
+      </div>
+      <div class="hud-right">
+        <div class="status" data-k="ready"><span class="dot"></span>教室就绪</div>
+        <div class="timer">09:10</div>
+      </div>
+    </header>
+    <nav class="rail">
+      <a class="active" href="class-w3.html">教室</a>
+      <a href="student-home-w2.html">首页</a>
+    </nav>
+    <section class="room-stage">
+      <div class="chips-bar">
+        <span class="chip-ph">摸底</span>
+        <span class="chip-ph">讲解</span>
+        <span class="chip-ph on">练习</span>
+        <span class="chip-ph">再讲</span>
+      </div>
+      <div class="room">
+        <div class="wall">
+          <div class="chalkboard">
+            <h2>板上保留本课步骤 · 题来自题库</h2>
+            <p class="bstep done">① 同号两数相加，取相同符号</p>
+            <p class="bstep done">② 并把绝对值相加</p>
+            <p class="bstep on">③ 异号则用较大绝对值减去较小绝对值</p>
+          </div>
+        </div>
+        <div class="floor"></div>
+        <div class="teacher look">
+          <div class="t-head"></div>
+          <div class="t-arm l"></div>
+          <div class="t-torso"></div>
+          <div class="t-arm r"></div>
+          <div class="t-legs"></div>
+        </div>
+        <div class="podium"></div>
+      </div>
+      <div class="qbox room-q">
+        <div class="diag-meta">题库 · questionId q-r-07 · 非板上现编</div>
+        <p style="margin:0 0 8px">(+7)+(-3) 等于多少？</p>
+        <div class="choices">
+          <label>A. 10</label>
+          <label style="border-color:var(--cyan)">B. 4</label>
+          <label>C. -10</label>
+          <label>D. -4</label>
+        </div>
+        <button class="btn primary" type="button" style="margin-top:10px">提交</button>
+      </div>
+      <div class="deck">
+        <div class="wave"><i></i><i></i><i></i><i></i><i></i></div>
+        <button class="icon-btn" type="button">MIC</button>
+        <button class="icon-btn" type="button">CAM</button>
+        <button class="icon-btn" type="button">INT</button>
+        <input placeholder="对着这道题说话也可" />
+        <button class="icon-btn hang" type="button">下课</button>
+      </div>
+    </section>
+  </div>
+</body>
+</html>
