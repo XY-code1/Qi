@@ -1,0 +1,101 @@
+{
+  "edition": "人教",
+  "packs": [
+    {
+      "subject": "语文",
+      "grade": "7",
+      "kp": {
+        "id": "kp-yu-7-metaphor",
+        "title": "比喻与拟人",
+        "script": "比喻是用熟悉的事物说明另一事物，常用「像」「仿佛」。拟人是把物当作人来写。两者都能让句子更具体。"
+      },
+      "questions": [
+        {
+          "id": "q-yu-7-1",
+          "stem": "「月亮像银盘」用了哪种修辞？",
+          "choices": ["比喻", "拟人", "夸张", "排比"],
+          "answer": "比喻",
+          "explain": "用「像」把月亮比作银盘，是比喻。"
+        },
+        {
+          "id": "q-yu-7-2",
+          "stem": "「小河欢快地唱着」主要是？",
+          "choices": ["比喻", "拟人", "反问", "对偶"],
+          "answer": "拟人",
+          "explain": "把小河当作人来「唱」，是拟人。"
+        },
+        {
+          "id": "q-yu-7-3",
+          "stem": "下列哪句是比喻？",
+          "choices": ["风在窗外说话", "他的心像石头一样硬", "星星眨着眼睛", "时间过得真快"],
+          "answer": "他的心像石头一样硬",
+          "explain": "含有「像」的相似比较才是比喻。"
+        }
+      ]
+    },
+    {
+      "subject": "数学",
+      "grade": "7",
+      "kp": {
+        "id": "kp-shu-7-linear",
+        "title": "有理数加减",
+        "script": "同号两数相加，取相同符号，并把绝对值相加。异号两数相加，取绝对值较大的符号，并用较大绝对值减去较小绝对值。"
+      },
+      "questions": [
+        {
+          "id": "q-shu-7-1",
+          "stem": "(-3)+(-5) 等于？",
+          "choices": ["8", "-8", "2", "-2"],
+          "answer": "-8",
+          "explain": "同号负数，绝对值相加得 8，符号为负。"
+        },
+        {
+          "id": "q-shu-7-2",
+          "stem": "5+(-8) 等于？",
+          "choices": ["13", "-13", "3", "-3"],
+          "answer": "-3",
+          "explain": "异号，用 8-5=3，符号随绝对值大的 -8。"
+        },
+        {
+          "id": "q-shu-7-3",
+          "stem": "|-4| 等于？",
+          "choices": ["-4", "4", "0", "8"],
+          "answer": "4",
+          "explain": "绝对值是到 0 的距离，|-4|=4。"
+        }
+      ]
+    },
+    {
+      "subject": "英语",
+      "grade": "7",
+      "kp": {
+        "id": "kp-en-7-be",
+        "title": "be 动词 am/is/are",
+        "script": "I 用 am，he/she/it 用 is，you/we/they 用 are。否定在后面加 not，一般疑问把 be 提前。"
+      },
+      "questions": [
+        {
+          "id": "q-en-7-1",
+          "stem": "She ____ a student.",
+          "choices": ["am", "is", "are", "be"],
+          "answer": "is",
+          "explain": "she 是第三人称单数，用 is。"
+        },
+        {
+          "id": "q-en-7-2",
+          "stem": "They ____ my friends.",
+          "choices": ["am", "is", "are", "be"],
+          "answer": "are",
+          "explain": "they 是复数，用 are。"
+        },
+        {
+          "id": "q-en-7-3",
+          "stem": "I ____ not a teacher.",
+          "choices": ["am", "is", "are", "be"],
+          "answer": "am",
+          "explain": "I 搭配 am。"
+        }
+      ]
+    }
+  ]
+}

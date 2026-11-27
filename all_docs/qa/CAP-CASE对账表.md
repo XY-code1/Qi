@@ -7,7 +7,7 @@
 | CAP-ID | 分期 | 专题验收摘录（可测） | CASE | 行为证据 | 视觉证据 | 状态 | 备注 |
 |--------|------|----------------------|------|----------|----------|------|------|
 | F-001–F-010 | 本期必有 | 启停、health、SPA、smoke、Docker | CASE-F-PLAT | `test:f-plat` 27/27；smoke 59/59 | N/A（Docker 仅 compose 文件） | PASS | F-006 未实跑容器 |
-| F-011–F-020 | 本期必有 | bootstrap 引导与鉴权 | CASE-F-BOOT-AUTH | f-plat health/bootstrap/401/uploads；ticket 一次性 smoke | `f-unconfigured.png` `f-gate.png` `f-voices.png` `f-contacts.png` | 行为 PASS；视觉 PASS | TokenGate 错口令不覆盖旧 token |
+| F-011–F-020 | 本期必有 | bootstrap 引导与鉴权 | CASE-F-BOOT-AUTH | f-plat health/bootstrap/401/uploads；ticket 一次性 smoke | `f-unconfigured.png` `f-gate.png` `f-voices.png` `f-contacts.png` | 行为 PASS；视觉见统一登录 CHG | 人员门改为 `/login`；ACCESS_TOKEN 空仍匿名 API（F-016 未自裁） |
 | F-021–F-033 | 本期必有 | 通话配置含缺口字段 | CASE-CALL-HANGUP-001（F-032） | smoke 挂断后立即允许新会话 | N/A | 未开始（F-032 本轮修回归） | 其余配置项仍未专题验收 |
 | F-034–F-054 | 本期必有 | 实时状态机、RTC、打断、WS 重连 | CASE-CALL-HANGUP-001（F-044/F-045） | smoke hangup→ended | 须舞台不遮挡 | 未开始（挂断回归本轮） | 无 Key 时媒体 Blocked；不得用本 CASE 顶替全集 GO |
 | F-055–F-070 | 本期必有 | ticket 桥与上游 REST | — | smoke | N/A | 未开始 | |
@@ -16,7 +16,7 @@
 | F-088–F-093 | 本期必有 | OpenAI 聊天可关 | — | smoke 有假上游 | — | 未开始 | |
 | F-094–F-104 | 本期必有 | 历史与转写幂等 | — | smoke | — | 未开始 | |
 | F-105–F-111 | 本期必有 | 清理与无 CUDA 说明 | CASE-F-OPS | f-plat 400 信封/无 X-Powered-By/横幅无密钥；cleanup 静态 | start/README CUDA | PASS | 105–107 为静态扫描，未等到 15min |
-| F-112–F-119 | 本期必有 | 四入口与科技感舞台 | CASE-F-UI | 四入口可点；TokenGate；未配 Key 引导 | `ftable/f-call.png` 等 | 行为 PASS；视觉 PASS | 原产品舞台媒体未在本行点「聊」；RTC 见 CAP-DH |
+| F-112–F-119 | 本期必有 | 四入口与科技感舞台 | CASE-F-UI | 四入口可点；统一登录门；未配 Key 引导 | `ftable/f-call.png` 等 | 行为 PASS；视觉见统一登录 CHG | 原产品舞台媒体未在本行点「聊」；RTC 见 CAP-DH |
 | F-120–F-123 / F-133–F-134 | 本期增量 | 无痕开关、实时落库、按会话/主体查询、隔离 B | CASE-MEM-S1-001 / CASE-MEM-S5-001 | smoke 57/57 含进程重启 | N/A | Step 1+5 PASS | F-134：杀进程再拉起后消息/会话/设置仍在 |
 | F-124–F-128 | 本期增量 | 异步摘要与融合 | CASE-MEM-S2-001 | smoke 35/35 | N/A | Step 2 PASS | 真融合需 OPENAI_*；无 Key 时 pending |
 | F-129–F-131 | 本期增量 | 自动/手动注入 | CASE-MEM-S3-001 | smoke 41/41 | `all_docs/qa/evidence/step3-mem-toast.png`；`step3-memory-toggles.png` | Step 3 PASS | 通话中已注入下一通生效；无 rolling 时 toast「暂无历史记忆」 |
@@ -37,7 +37,7 @@
 | CAP-PATH-01–08 | 教育 Wave2 | 路径落库与今日课 | CASE-EDU-W2-PATH | 诊断后有 items；无 pathItem 422；开课 kp 对齐 | `w2-today.png` `w2-week.png` | 行为 PASS；视觉 PASS | 替换 W1 LIMIT 1 主路径 |
 | CAP-QB2-01–05 | 教育 Wave2 | 错题/组练/难度 | CASE-EDU-W2-PATH | 课中错题入本；generated 422；drawByKp | `w2-wrong.png` | 行为 PASS；视觉 PASS | 无「AI 出类似题」按钮 |
 | CAP-PAR-PATH | 教育 Wave2 | 家长路径进度 | CASE-EDU-W2-PATH | `GET /mastery` n/总；下一步 KP | `w2-parent-path.png` | 行为 PASS；视觉 PASS | ≠ 完整仪表盘；无 80% 假进度 |
-| CAP-TALK-01–09 | 教育 Wave3 | 分类接话、前置短答、芯片、低置信不改学情 | CASE-EDU-W3-TALK（未写） | — | — | 未开始 | 需求已批；实现前不得宣称完成 |
-| CAP-ROOM-01–06 | 教育 Wave3 | 远程教室主舞台、动作、失败可见、家长半身 | CASE-EDU-W3-ROOM（未写） | — | — | 未开始 | S-ROOM-01；禁 overlay 完成 |
-| CAP-BOARD-01–06 | 教育 Wave3 | 逐步板书、口播对齐、禁假写 | CASE-EDU-W3-BOARD（未写） | — | — | 未开始 | 无脚本空板 |
-| CAP-EVID-01–06 | 教育 Wave3 | 证据闸；猜测/ASR 单独不够 | CASE-EDU-W3-EVID（未写） | — | — | 未开始 | 课中锁定 pathItem |
+| CAP-TALK-01–09 | 教育 Wave3 | 分类接话、前置短答、芯片、低置信不改学情 | CASE-EDU-W3-TALK | `test:edu-w3` 分类/低置信/禁换课；uisim talk 黄条 | `w3-talk.png` | 行为 PASS；视觉 PASS | 芯片只读；无「我会了」；**不得**顶 F 表 / 本期 GO |
+| CAP-ROOM-01–06 | 教育 Wave3 | 远程教室主舞台、动作、失败可见、家长半身 | CASE-EDU-W3-ROOM | `test:edu-w3` ready/pose/fail/家长403；m3 分码；uisim CLS-ROOM | `w3-class.png` `w3-lookback.png` `w3-fail.png` `w3-spike.png` | 行为 PASS；视觉已重采真人讲台（夹具为照片占位） | S-ROOM-01 spike 仍几何；产品教室=讲台 Live 数字人；无 Key 音频 Blocked；**不得**顶 F 表 GO |
+| CAP-BOARD-01–06 | 教育 Wave3 | 逐步板书、口播对齐、禁假写 | CASE-EDU-W3-BOARD | `test:edu-w3` body/空板/overlay/口播绑步；uisim empty/drill | `w3-empty.png` `w3-drill.png` | 行为 PASS；视觉 PASS | 练习叠教室；空板口讲；**不得**顶 F 表 GO |
+| CAP-EVID-01–06 | 教育 Wave3 | 证据闸；猜测/ASR 单独不够 | CASE-EDU-W3-EVID | `test:edu-w3` 猜测/ASR/会了/课中锁 | N/A | 行为 PASS；视觉 N/A | 闸无独立屏；**不得**顶 F 表 GO |

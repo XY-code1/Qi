@@ -1,0 +1,94 @@
+﻿<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>通话 · STANDBY</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="shell">
+    <header class="hud">
+      <div class="brand">
+        <div class="brand-mark"></div>
+        <div>AETHER LINK<div class="brand-sub">REALTIME DIGITAL HUMAN</div></div>
+        <span class="badge">VIDU S1 LIVE</span>
+      </div>
+      <div class="hud-right">
+        <a class="badge hud-link" href="#">API 文档</a>
+        <div class="status" data-k="idle"><span class="dot"></span>STANDBY</div>
+        <div class="timer">00:00</div>
+      </div>
+    </header>
+    <nav class="rail">
+      <a class="active" href="call.html">通话</a>
+      <a href="voices.html">音色</a>
+      <a href="contacts.html">联系人</a>
+      <a href="history.html">历史</a>
+      <div class="rail-gap"></div>
+      <a href="../edu-agent/mocks/student-home-w2.html">教育</a>
+      <a href="../edu-agent/mocks/parent-home.html">家长</a>
+      <a href="admin.html">权限</a>
+      <a href="#">配置</a>
+    </nav>
+    <section class="stage">
+      <div class="particles"><span></span><span></span><span></span><span></span></div>
+      <div class="thread-pane">
+        <div class="thread-log">
+          <div class="thread-empty">语音模式不显示形象图<br />接通后，双方说话内容会像微信一样出现在这里</div>
+        </div>
+      </div>
+      <div class="deck">
+        <div class="wave idle"><i></i><i></i><i></i><i></i><i></i></div>
+        <button class="icon-btn off" disabled>MIC</button>
+        <button class="icon-btn" disabled>INT</button>
+        <button class="icon-btn mem" title="注入上次记忆" disabled>MEM</button>
+        <button class="icon-btn deck-soon" disabled>REF</button>
+        <button class="icon-btn deck-soon" disabled>SCR</button>
+        <input placeholder="向数字人发送文字（由 TA 念出）" disabled />
+        <button class="icon-btn go">GO</button>
+      </div>
+      <div class="hud-toast" data-toast="memory">已注入记忆（128 字）</div>
+    </section>
+    <aside class="drawer">
+      <div class="row" style="margin-bottom:8px">
+        <h2 style="margin:0">LINK SETUP</h2>
+        <button class="btn small" style="margin-left:auto">＋ 创建数字人</button>
+      </div>
+      <h3 class="preset-title">快速开聊 · 官方风格预设</h3>
+      <div class="preset-grid">
+        <div class="preset-card on">
+          <div class="preset-thumb" style="background:linear-gradient(135deg,#1a3a4a,#00b7e0);width:52px;height:52px;border-radius:8px"></div>
+          <div>
+            <div class="card-title" style="font-size:13px">甜甜 Tina</div>
+            <div class="card-sub">陪伴客服</div>
+          </div>
+          <button class="btn small">聊</button>
+        </div>
+      </div>
+      <div class="upload-guide">
+        <span class="chip ok">推荐：正脸半身</span>
+        <span class="chip warn">避免：遮挡五官</span>
+      </div>
+      <div class="field">
+        <label>数字人形象</label>
+        <div class="row">
+          <div class="avatar">+</div>
+          <textarea placeholder="粘贴 https://… 或点击上传" style="min-height:64px"></textarea>
+        </div>
+      </div>
+      <div class="field">
+        <label>长期记忆</label>
+        <label class="adv-toggle on" style="display:block;margin-bottom:8px">
+          <span class="adv-toggle-head"><input type="checkbox" checked /> 记忆功能总开关</span>
+        </label>
+        <label class="adv-toggle on" style="display:block">
+          <span class="adv-toggle-head"><input type="checkbox" checked /> 自动注入记忆</span>
+        </label>
+        <p class="hint" style="margin-top:8px">关闭总开关=无痕：不记录、不摘要、不注入。自动注入在接通时写入人设。</p>
+      </div>
+      <button class="btn primary">建立链路</button>
+    </aside>
+  </div>
+</body>
+</html>

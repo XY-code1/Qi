@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>音色</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="shell">
+    <header class="hud">
+      <div class="brand">
+        <div class="brand-mark"></div>
+        <div>AETHER LINK<div class="brand-sub">VOICE MATRIX</div></div>
+      </div>
+      <div class="hud-right"><div class="status"><span class="dot"></span>STANDBY</div></div>
+    </header>
+    <nav class="rail">
+      <a href="call.html">通话</a>
+      <a class="active" href="voices.html">音色</a>
+      <a href="contacts.html">联系人</a>
+      <a href="history.html">历史</a>
+    </nav>
+    <section class="stage">
+      <div class="frame"><div class="corner-tr"></div><div class="corner-bl"></div><div class="scan"></div><div class="face">STAGE REMAINS</div></div>
+    </section>
+    <aside class="drawer">
+      <h2>VOICES</h2>
+      <p class="hint">内置音色无需克隆；有 demo 地址可点试听。</p>
+      <div class="notice">音色克隆未启用：请配置 <code>PUBLIC_BASE_URL</code> 后重启。内置与上游音色仍可直接使用。</div>
+      <h3 style="font-size:12px;letter-spacing:.12em;margin:12px 0 8px">内置官方音色（即选即用）</h3>
+      <div class="card row">
+        <div class="card-main" style="flex:1">
+          <div class="card-title">甜甜 Tina <span class="chip ok">内置</span></div>
+          <div class="card-sub">Tina · 温暖甜美</div>
+        </div>
+        <button class="btn small">试听</button>
+        <button class="btn small">使用中</button>
+      </div>
+      <div class="card row">
+        <div style="flex:1">
+          <div class="card-title">晨煦 Ethan <span class="chip">内置</span></div>
+          <div class="card-sub">Ethan · 阳光普通话</div>
+        </div>
+        <button class="btn small">试听</button>
+        <button class="btn small">使用</button>
+      </div>
+      <div class="card" style="margin-top:16px">
+        <div class="card-title">上传参考音频 · 克隆专属音色</div>
+        <div class="field" style="margin-top:10px">
+          <label>声音 ID</label>
+          <input placeholder="my_voice_01" />
+        </div>
+        <div class="field">
+          <label>参考音频 <span>10–60 秒</span></label>
+          <div class="row" style="gap:8px">
+            <button class="btn" style="flex:1">选择音频</button>
+            <button class="btn small">试听</button>
+          </div>
+        </div>
+        <button class="btn primary" disabled>开始克隆</button>
+      </div>
+    </aside>
+  </div>
+</body>
+</html>

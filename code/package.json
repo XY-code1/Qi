@@ -1,0 +1,37 @@
+{
+  "name": "aether-link",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Aether Link · 实时数字人对话（Vidu S1 Live + AliRTC）",
+  "license": "MIT",
+  "workspaces": [
+    "server",
+    "web"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "npm run dev --workspace server & npm run dev --workspace web",
+    "dev:server": "npm run dev --workspace server",
+    "dev:web": "npm run dev --workspace web",
+    "build": "npm run build --workspace web",
+    "start": "npm run start --workspace server",
+    "smoke": "node server/test/smoke.mjs",
+    "verify:cap": "node scripts/verify-cap-reconcile.mjs",
+    "verify:cap:go": "node scripts/verify-cap-reconcile.mjs --go",
+    "verify:edu-visual": "node scripts/verify-edu-visual.mjs",
+    "verify:uisim": "node tests/ui_sim/run_all.mjs",
+    "test:edu-m1": "node server/test/edu-m1.mjs",
+    "test:edu-m3": "node server/test/edu-m3.mjs",
+    "test:edu-m4": "node server/test/edu-m4.mjs",
+    "test:edu-contract": "node server/test/edu-contract.mjs",
+    "test:edu-w2": "node server/test/edu-w2-path.mjs",
+    "test:edu-w3": "node server/test/edu-w3-classroom.mjs",
+    "test:f-plat": "node server/test/f-table-plat.mjs",
+    "verify:all": "npm run verify:cap && npm run test:f-plat && npm run smoke && npm run test:edu-w2 && npm run test:edu-w3 && npm run verify:uisim && npm run verify:edu-visual"
+  },
+  "devDependencies": {
+    "playwright": "^1.65.1"
+  }
+}

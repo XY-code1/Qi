@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>权限管理</title>
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+    .shell.setup-full {
+      grid-template-columns: var(--rail-w) 1fr;
+      grid-template-areas: "hud hud" "rail main";
+    }
+    .setup-main { grid-area: main; padding: 28px 40px 40px; overflow: auto; }
+    .admin-grid { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(280px, 0.7fr); gap: 24px; align-items: start; }
+    .table { width: 100%; border-collapse: collapse; }
+    .table th, .table td { text-align: left; padding: 12px 14px; border-bottom: 1px solid rgba(0, 212, 255, 0.1); font-size: 13px; }
+    .table th { color: var(--text-dim); font-size: 12px; letter-spacing: 0.08em; }
+    .chip { display: inline-block; padding: 2px 8px; border-radius: 999px; font-size: 11px; border: 1px solid var(--stroke); }
+    .chip.ops { color: var(--cyan); }
+    .chip.parent { color: var(--violet); }
+    .chip.student { color: var(--neon, #00ffc6); }
+    .rail-gap { flex: 1; }
+  </style>
+</head>
+<body>
+  <div class="shell setup-full">
+    <header class="hud">
+      <div class="brand">
+        <div class="brand-mark"></div>
+        <div>AETHER LINK<div class="brand-sub">ACCESS CONTROL</div></div>
+        <span class="badge">OPS</span>
+      </div>
+      <div class="hud-right">
+        <a class="badge hud-link" href="call.html">返回通话</a>
+        <a class="badge hud-link" href="#">退出</a>
+      </div>
+    </header>
+    <nav class="rail">
+      <a href="call.html">通话</a>
+      <a href="voices.html">音色</a>
+      <a href="contacts.html">联系人</a>
+      <a href="history.html">历史</a>
+      <div class="rail-gap"></div>
+      <a href="../edu-agent/mocks/student-home-w2.html">教育</a>
+      <a href="../edu-agent/mocks/parent-home.html">家长</a>
+      <a class="active" href="admin.html">权限</a>
+      <a href="#">配置</a>
+    </nav>
+    <main class="setup-main">
+      <h1 style="margin:0 0 6px;font-size:22px;letter-spacing:0.08em">权限管理</h1>
+      <p class="hint">全站只此一套账号。运维可建运维号；家长自行注册；学生由家长创建。</p>
+      <div class="admin-grid">
+        <div class="card">
+          <div class="card-title">账号</div>
+          <table class="table">
+            <thead>
+              <tr><th>账号</th><th>角色</th><th>年级</th><th>创建</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>ops</td><td><span class="chip ops">运维</span></td><td>—</td><td>内置</td></tr>
+              <tr><td>parent_li</td><td><span class="chip parent">家长</span></td><td>—</td><td>2026-11-27</td></tr>
+              <tr><td>xiaoming</td><td><span class="chip student">学生</span></td><td>七年级</td><td>2026-11-27</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="card">
+          <div class="card-title">新建运维</div>
+          <p class="card-sub">不能从这里开家长/学生号，避免绕过绑定与同意。</p>
+          <div class="field"><label>账号</label><input placeholder="ops_backup" /></div>
+          <div class="field"><label>密码</label><input type="password" placeholder="至少 6 位" /></div>
+          <button class="btn primary">创建运维账号</button>
+        </div>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

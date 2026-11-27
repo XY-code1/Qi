@@ -7,26 +7,26 @@
 
 - [x] 阶段 0 源码分析
 - [x] 阶段 1 功能编号对照表（用户已确认）
-- [ ] 阶段 2 技术方案（**待用户确认**）
-- [ ] 阶段 3 UI 设计规范
-- [ ] 阶段 4 开发实现
-- [ ] 阶段 5 一键启动
-- [ ] 阶段 6 自测验收
+- [x] 阶段 2 技术方案（用户已确认）
+- [x] 阶段 3 UI 设计规范（用户已批准视觉）
+- [x] 阶段 4 开发实现（控制面 smoke 23/23；真实口型待 VIDU_API_KEY）
+- [x] 阶段 5 一键启动（Node 20+，不检 Python/CUDA）
+- [ ] 阶段 6 自测验收（媒体面 Blocked：无 VIDU_API_KEY）
 
 ## F 勾选
 
 ### 平台 F-001–F-010
 
-- [ ] F-001 HTTP :8787
-- [ ] F-002 生产 SPA 托管
-- [ ] F-003 开发 Vite 代理
-- [ ] F-004 .env
-- [ ] F-005 DATA_DIR
-- [ ] F-006 Docker
-- [ ] F-007 smoke
-- [ ] F-008 start.bat/sh
-- [ ] F-009 stop.bat/sh
-- [ ] F-010 README
+- [x] F-001 HTTP :8787
+- [x] F-002 生产 SPA 托管
+- [x] F-003 开发 Vite 代理
+- [x] F-004 .env
+- [x] F-005 DATA_DIR
+- [x] F-006 Docker
+- [x] F-007 smoke（23/23）
+- [x] F-008 start.bat/sh
+- [x] F-009 stop.bat/sh
+- [x] F-010 README
 
 ### 引导 / 鉴权 F-011–F-020
 

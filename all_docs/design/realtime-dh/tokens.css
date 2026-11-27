@@ -1,0 +1,27 @@
+:root {
+  --bg-0: #070a10;
+  --bg-1: #0a0e17;
+  --bg-2: #0d1117;
+  --glass: rgba(13, 17, 23, 0.72);
+  --glass-2: rgba(10, 14, 23, 0.88);
+  --stroke: rgba(0, 212, 255, 0.22);
+  --stroke-strong: rgba(0, 212, 255, 0.55);
+  --cyan: #00d4ff;
+  --neon: #00ffc6;
+  --violet: #7b61ff;
+  --text: #e8f1ff;
+  --text-dim: #8ba0b8;
+  --text-faint: #5c7188;
+  --danger: #ff4d6a;
+  --warn: #ffc14d;
+  --ok: #00ffc6;
+  --mono: "IBM Plex Mono", ui-monospace, "Cascadia Mono", monospace;
+  --sans: "IBM Plex Sans", "PingFang SC", "Microsoft YaHei", sans-serif;
+  --radius: 14px;
+  --hud-h: 56px;
+  --rail-w: 72px;
+  --drawer-w: min(420px, 32vw);
+  --gutter: clamp(16px, 2vw, 28px);
+  --shadow: 0 0 0 1px var(--stroke), 0 18px 50px rgba(0, 0, 0, 0.45);
+  font-size: clamp(14px, 0.85vw + 10px, 16px);
+}

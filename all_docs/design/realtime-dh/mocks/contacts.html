@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>联系人</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="shell">
+    <header class="hud">
+      <div class="brand">
+        <div class="brand-mark"></div>
+        <div>AETHER LINK<div class="brand-sub">CONTACTS</div></div>
+      </div>
+      <div class="hud-right"><div class="status"><span class="dot"></span>STANDBY</div></div>
+    </header>
+    <nav class="rail">
+      <a href="call.html">通话</a>
+      <a href="voices.html">音色</a>
+      <a class="active" href="contacts.html">联系人</a>
+      <a href="history.html">历史</a>
+    </nav>
+    <section class="stage">
+      <div class="frame"><div class="corner-tr"></div><div class="corner-bl"></div><div class="scan"></div><div class="face">STAGE REMAINS</div></div>
+    </section>
+    <aside class="drawer">
+      <div class="row" style="margin-bottom:12px">
+        <h2 style="margin:0">CONTACTS</h2>
+        <button class="btn small" style="margin-left:auto">＋ 新建</button>
+      </div>
+      <input placeholder="搜索姓名 / 关系" style="width:100%;margin-bottom:12px;background:var(--bg-0);border:1px solid var(--stroke);color:var(--text);border-radius:8px;padding:8px 10px" />
+      <div class="card">
+        <div class="row">
+          <div class="avatar">雅</div>
+          <div style="flex:1;min-width:0">
+            <div class="card-title">小雅 <span class="chip ok">置顶</span> <span class="chip">课程助教</span></div>
+            <div class="card-sub">老板，我是小雅。以后想说的话都可以慢慢告诉我。</div>
+          </div>
+        </div>
+        <div class="actions" style="margin:10px 0 0;justify-content:flex-end">
+          <button class="btn small">通话</button>
+          <button class="btn small">聊天</button>
+          <button class="btn small">编辑</button>
+          <button class="btn small" style="color:var(--danger)">删</button>
+        </div>
+      </div>
+      <div class="card">
+        <div class="row">
+          <div class="avatar">川</div>
+          <div style="flex:1">
+            <div class="card-title">林川 <span class="chip">顾问</span></div>
+            <div class="card-sub">语音通话已结束，已保存 4 条对话记录</div>
+          </div>
+        </div>
+        <div class="actions" style="margin:10px 0 0;justify-content:flex-end">
+          <button class="btn small">通话</button>
+          <button class="btn small">聊天</button>
+          <button class="btn small">编辑</button>
+          <button class="btn small" style="color:var(--danger)">删</button>
+        </div>
+      </div>
+      <div class="card">
+        <div class="row">
+          <div class="avatar">晴</div>
+          <div style="flex:1">
+            <div class="card-title">晴空 <span class="chip">陪伴</span></div>
+            <div class="card-sub">还没有对话</div>
+          </div>
+        </div>
+        <div class="actions" style="margin:10px 0 0;justify-content:flex-end">
+          <button class="btn small">通话</button>
+          <button class="btn small">聊天</button>
+          <button class="btn small">编辑</button>
+          <button class="btn small" style="color:var(--danger)">删</button>
+        </div>
+      </div>
+      <p class="hint">未配置 OPENAI_* 时「聊天」按钮隐藏，与源项目一致。置顶针在编辑层。</p>
+    </aside>
+  </div>
+</body>
+</html>
