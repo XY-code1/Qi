@@ -3,7 +3,9 @@
 
 > 改集合须用户书面同意 + `all_docs/changes/`。  
 > 原产品 ID：`功能编号对照表.md` 的 **F-xxx**（不废止）。  
-> 教育 W1 ID：专题 L3 的 **CAP-ORCH/DH/TUTOR/PAR/SAFE/ROLE** + **CAP-CONTENT-01–03**（对应 REQ-E060–E062）。
+> 教育 W1 ID：专题 L3 的 **CAP-ORCH/DH/TUTOR/PAR/SAFE/ROLE** + **CAP-CONTENT-01–03**。  
+> 教育 Wave2 ID：专题 L3 的 **CAP-DIAG / GRAPH / CURR / MAST / PATH / QB2** + **CAP-PAR-PATH**（`2026-11-27-Wave2自主规划-需求.md`）。  
+> 教育 Wave3 ID：专题 L3 的 **CAP-TALK / ROOM / BOARD / EVID**（`2026-11-27-Wave3远程讲台-需求.md`）。
 
 ## 冻结行（本期必有）
 
@@ -30,6 +32,17 @@
 | CAP-DH-01–07 | 教育 W1 | 学生/家长真 Live、禁假、免配表、打断插话、转写、失败可见 | PASS 或用户书面 DEFER；无 Key 时媒体 **Blocked** |
 | CAP-PAR-01–06 | 教育 W1 | 自动报告、真字段、历史、不编造、告警、禁改分 | PASS 或用户书面 DEFER |
 | CAP-SAFE-01–05 | 教育 W1 | 适龄拦截、摘要、Key/PII、IDOR、禁人脸鉴定 | PASS 或用户书面 DEFER |
+| CAP-DIAG-01–07 | 教育 Wave2 | 摸底诊断、禁跳过、库内客观题、掌握初值 | PASS 或用户书面 DEFER |
+| CAP-GRAPH-01–04 | 教育 Wave2 | 七年级知识树、前置边、G8/G9 空树 | PASS 或用户书面 DEFER |
+| CAP-CURR-01–05 | 教育 Wave2 | 七年级章/KP/题下限自检、G8/G9 空态 | PASS 或用户书面 DEFER |
+| CAP-MAST-01–05 | 教育 Wave2 | 掌握四态、只认作答证据 | PASS 或用户书面 DEFER |
+| CAP-PATH-01–08 | 教育 Wave2 | 路径落库、今日课、周视图、开课绑 pathItem | PASS 或用户书面 DEFER |
+| CAP-QB2-01–05 | 教育 Wave2 | 错题本、按 KP 组练、难度分层 | PASS 或用户书面 DEFER |
+| CAP-PAR-PATH | 教育 Wave2 | 家长路径进度只读（非完整仪表盘） | PASS 或用户书面 DEFER |
+| CAP-TALK-01–09 | 教育 Wave3 | 课中接话分类、前置短答、阶段芯片、低置信不改学情 | PASS 或用户书面 DEFER |
+| CAP-ROOM-01–06 | 教育 Wave3 | 学生课远程教室、转身指板回头、失败可见、家长不进教室 | PASS 或用户书面 DEFER；S-ROOM-01 NO-GO 不得 overlay 冒充 |
+| CAP-BOARD-01–06 | 教育 Wave3 | 板书逐步真内容、口播对齐、禁 overlay 完成态 | PASS 或用户书面 DEFER |
+| CAP-EVID-01–06 | 教育 Wave3 | 证据包才换阶段/掌握/路径；ASR 不得单独写库 | PASS 或用户书面 DEFER |
 
 无 Key 时 F-038、CAP-DH-01/02 等真实媒体项允许验收状态为 **Blocked（缺 VIDU_API_KEY）**，不得用假视频改 PASS。  
 F-124–F-128 无 `OPENAI_*` 时允许 **Blocked（缺摘要模型）**，不得用假摘要改 PASS。
@@ -42,3 +55,5 @@ F-124–F-128 无 `OPENAI_*` 时允许 **Blocked（缺摘要模型）**，不得
 | 2026-11-21 | 冻结 F-001…F-119 全集 | 用户书面「认可这张 F 表」 |
 | 2026-11-21 | 追加 F-120…F-134 长期记忆 | 用户确认任务书 + 隔离方案「B」 |
 | 2026-11-27 | 追加教育 W1 CAP-ROLE/CONTENT/ORCH/TUTOR/DH/PAR/SAFE | 计划门禁用户原话「A」；计划 `2026-11-27-初中教育智能体-plan.md` |
+| 2026-11-27 | 追加教育 Wave2 CAP-DIAG/GRAPH/CURR/MAST/PATH/QB2/PAR-PATH | 用户原话「批准需求」；`2026-11-27-Wave2自主规划-需求.md` |
+| 2026-11-27 | 追加教育 Wave3 CAP-TALK/ROOM/BOARD/EVID | 用户原话「批准需求」；`2026-11-27-Wave3远程讲台-需求.md` |
